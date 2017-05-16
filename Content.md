@@ -1,6 +1,6 @@
 # Content
 
-**This document is designed to help you write and edit content on the website.**
+*This document is designed to help you write and edit content on the website.*
 
 ## Creating a blog post
 
