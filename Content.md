@@ -4,7 +4,7 @@
 
 ## Creating a blog post
 
-Blog posts are stored as [markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) files inside the `_posts` directory. The files must be named using the following format: `YYYY-MM-DD-title.md`.
+Blog posts are stored as [markdown](https://guides.github.com/features/mastering-markdown/) files inside the `_posts` directory. The files must be named using the following format: `YYYY-MM-DD-title.md`.
 
 All blog posts must use the following template to be displayed correctly:
 
