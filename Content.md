@@ -29,7 +29,7 @@ In addition to Markdown, there are several *liquid* tags that can be used to for
 
 To embed a highlighted code snippet in your post, wrap the code in `highlight` liquid tags. The output will look similar to the code snippet below.
 
-```
+```ruby
 {% highlight ruby %}
   // your code goes here
 {% endhighlight %}
