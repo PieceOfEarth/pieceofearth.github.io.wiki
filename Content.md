@@ -41,8 +41,22 @@ For example, to add an image of a Christmas tree to my post, I might copy the fi
 
 Inside your post you should use the following snippet to insert the image. Paste the snippet at the position you want to add the image, replacing the URL with that of your newly copied image. The text inside the square brackets (`[]`) is text that will appear if you hover over the image.
 
-```
+```md
 ![A beautiful Christmas tree]({{ site.url }}/assets/tree.jpg)
+```
+
+## Adding links
+
+To add a link to another website, an image, or some other piece of content, use the following snippet. The square brackets enclose the link text whilst the regular brackets enclose the URL.
+
+```md
+To find out more, just [Google](https://google.com) it!
+```
+
+To link to another page on the website, use the following snippet. This will ensure that links stay active if we ever change our URL.
+
+```md
+[Holiday Wishes!]({{ site.baseurl }}{% post_url 2001-12-25-holiday-wishes %})
 ```
 
 ## Formatting
