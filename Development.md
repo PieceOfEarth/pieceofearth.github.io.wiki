@@ -22,6 +22,10 @@ On Macintosh OSX, the steps are as follows:
 
 3. **Download the `bundler` tool by typing `gem install bundler` in a terminal window.** This is a tool that manages *dependencies* on Ruby packages, known as *Gems*. These dependencies are pieces of software written by others that have been used in the project.
 
-4. **Use Bundler to set up GitHub Pages and Jekyll locally by typing `bundle install`.** You may be prompted for your user's password at this step.
+4. **Grab a copy of the project repository by typing `git clone https://github.com/PieceOfEarth/pieceofearth.github.io.git` in a terminal window**. This will download the files for the website and all of the historical changes.
 
-5. **Run the Jekyll static page generator by typing `bundle exec jekyll serve` in a terminal window.** The website should now be hosted at [http://127.0.0.1:4000/](http://127.0.0.1:4000/)! 🎈 
+5. **Navigate to the project directory by typing `cd pieceofearth.github.io` in a terminal window.**
+
+6. **Use Bundler to set up GitHub Pages and Jekyll locally by typing `bundle install`.** You may be prompted for your user's password at this step.
+
+7. **Run the Jekyll static page generator by typing `bundle exec jekyll serve` in a terminal window.** The website should now be hosted at [http://127.0.0.1:4000/](http://127.0.0.1:4000/)! 🎈 
