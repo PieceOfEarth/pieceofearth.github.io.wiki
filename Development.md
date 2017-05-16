@@ -9,3 +9,21 @@ The website is run using GitHub Pages and the Jekyll _static site generator_. Co
 Content is written using [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) and should be easily readable and editable in the browser. GitHub allows files to be edited directly and offers a _preview_ function for Markdown files, which should eliminate the need for locally-hosted copies.
 
 The domain name is configured using the provider's management tool and the `CNAME` file in the project's root directory.
+
+## Setting up your environment
+
+Before you can begin development you must install the tools _locally_. GitHub has provided documentation for doing this [here](https://help.github.com/articles/setting-up-your-github-pages-site-locally-with-jekyll/).
+
+On Macintosh OSX, the steps are as follows:
+
+1. **Download `git` by typing `brew install git` in a terminal window.** This is a *version control system* that GitHub is based around. Using version control allows changes to be undone if something has gone wrong, or for the history of a project to be viewed at a later date.
+
+2. **Download `ruby` by typing `brew install ruby` in a terminal window.** This is a programming language used by Jekyll.
+
+3. **Download the `bundler` tool by typing `gem install bundler` in a terminal window.** This is a tool that manages *dependencies* on Ruby packages, known as *Gems*. These dependencies are pieces of software written by others that have been used in the project.
+
+4. **Use Bundler to set up GitHub Pages and Jekyll locally by typing `bundle install`.** You may be prompted for your user's password at this step.
+
+5. **Run the Jekyll static page generator by typing `bundle exec jekyll serve` in a terminal window.**
+
+6. **The website should now be hosted at [http://127.0.0.1:4000/](http://127.0.0.1:4000/)**! 🎈 
