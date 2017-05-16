@@ -24,6 +24,4 @@ On Macintosh OSX, the steps are as follows:
 
 4. **Use Bundler to set up GitHub Pages and Jekyll locally by typing `bundle install`.** You may be prompted for your user's password at this step.
 
-5. **Run the Jekyll static page generator by typing `bundle exec jekyll serve` in a terminal window.**
-
-6. **The website should now be hosted at [http://127.0.0.1:4000/](http://127.0.0.1:4000/)**! 🎈 
+5. **Run the Jekyll static page generator by typing `bundle exec jekyll serve` in a terminal window.** The website should now be hosted at [http://127.0.0.1:4000/](http://127.0.0.1:4000/)! 🎈 
