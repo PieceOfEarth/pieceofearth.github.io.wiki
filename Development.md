@@ -16,7 +16,7 @@ Before you can begin development you must install the tools _locally_. GitHub ha
 
 ### Macintosh OSX
 
-On Macintosh OSX, the steps are as follows:
+To set up your development environment, open a terminal window and navigate to a directory of your choice. The website files will be stored in this directory so choose somewhere memorable and easy to find. To change directory inside the terminal, use the `cd` command.
 
 1. **Download `git` by typing `brew install git` in a terminal window.** This is a *version control system* that GitHub is based around. Using version control allows changes to be undone if something has gone wrong, or for the history of a project to be viewed at a later date.
 
