@@ -33,6 +33,18 @@ permalink: about/
 ---
 ```
 
+## Adding images
+
+To add an image to your post you must add it to the `assets` directory. Create a subdirectory for your post, named something that easily identifies it (such as the title of your post), and copy the image(s) into that.
+
+For example, to add an image of a Christmas tree to my post, I might copy the file to `assets/holiday-wishes/tree.jpg`.
+
+Inside your post you should use the following snippet to insert the image. Paste the snippet at the position you want to add the image, replacing the URL with that of your newly copied image. The text inside the square brackets (`[]`) is text that will appear if you hover over the image.
+
+```
+![A beautiful Christmas tree]({{ site.url }}/assets/tree.jpg)
+```
+
 ## Formatting
 
 In addition to markdown, there are several *liquid* tags that can be used to format your posts. These tags surround the content to be modified.
