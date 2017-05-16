@@ -25,6 +25,14 @@ To create a blog post, copy that template and modify it to include your content.
 
 To create a *main* page, such as an *about us* page, a markdown file should be saved in the project's root directory, using the desired URL as the filename. For example, to create an about us page that will be served at `/about.html`, name the file `about.md`.
 
+Alternatively, if you wish to create a page without a *file extension* (such as `/about`), you can add a `permalink` property to the header.
+
+```
+---
+permalink: about/
+---
+```
+
 ## Formatting
 
 In addition to markdown, there are several *liquid* tags that can be used to format your posts. These tags surround the content to be modified.
