@@ -4,7 +4,7 @@
 
 ## Creating a blog post
 
-Blog posts are stored as [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) files inside the `_posts` directory. The files must be named using the following format: `YEAR-MONTH-DAY-title.md`.
+Blog posts are stored as [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) files inside the `_posts` directory. The files must be named using the following format: `YYYY-MM-DD-title.md`.
 
 All blog posts must use the following template to be displayed correctly:
 
@@ -19,4 +19,4 @@ categories: blog post
 This is my *first* blog post. It uses Markdown, which you can [Google](http://google.com) to learn about.
 ```
 
-To create a blog post, copy that template and modify it to include your content. Take care to modify the categories, the date and the title from the header (the bit between the `---` lines)!
+To create a blog post, copy that template and modify it to include your content. Take care to modify the categories, the date and the title from the header (the bit between the `---` lines)! Save your file using the naming scheme describe - for example `2001-12-25-holiday-wishes.md`.
