@@ -14,6 +14,8 @@ The domain name is configured using the provider's management tool and the `CNAM
 
 Before you can begin development you must install the tools _locally_. GitHub has provided documentation for doing this [here](https://help.github.com/articles/setting-up-your-github-pages-site-locally-with-jekyll/).
 
+### Macintosh OSX
+
 On Macintosh OSX, the steps are as follows:
 
 1. **Download `git` by typing `brew install git` in a terminal window.** This is a *version control system* that GitHub is based around. Using version control allows changes to be undone if something has gone wrong, or for the history of a project to be viewed at a later date.
