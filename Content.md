@@ -13,13 +13,16 @@ All blog posts must use the following template to be displayed correctly:
 layout: post
 title:  "My first blog post!"
 date:   YYYY-MM-DD HH:MM:SS
-categories: blog post
+authors:
+ - Luke
+ - Another author
+tags: miscellanea oddities
 ---
 
 This is my *first* blog post. It uses Markdown, which you can [Google](http://google.com) to learn about.
 ```
 
-To create a blog post, copy that template and modify it to include your content. Take care to modify the categories, the date and the title from the header (the bit between the `---` lines)! Save your file using the naming scheme describe - for example `2001-12-25-holiday-wishes.md`.
+To create a blog post, copy that template and modify it to include your content. Take care to modify the `date`, the `author` and the `title` from the header (the bit between the `---` lines)! You can also specify one or more `tags`, using a space to separate them. Save your file using the naming scheme describe - for example `2001-12-25-holiday-wishes.md`.
 
 ## Creating a main page
 
@@ -29,9 +32,15 @@ Alternatively, if you wish to create a page without a *file extension* (such as 
 
 ```
 ---
-permalink: about/
+layout: default
+permalink: 'about/'
+title: 'About us'
 ---
+
+What an amazing project!
 ```
+
+When adding a main page, take care to use the `default` layout.
 
 ## Adding images
 
